@@ -29,36 +29,20 @@ Google의 공개 샘플은 난독화된 과거 자료입니다. 프로젝트의 
 
 <table>
 <tr>
-<td width="35%"><strong>성과 개요</strong><br><br>전체 이벤트와 주요 지표의 변화를 살펴보고 우선 확인할 기간을 찾습니다.</td>
-<td width="65%"><a href="screenshots/1.%20%E1%84%89%E1%85%A5%E1%86%BC%E1%84%80%E1%85%AA%E1%84%80%E1%85%A2%E1%84%8B%E1%85%AD%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png"><img src="screenshots/1.%20%E1%84%89%E1%85%A5%E1%86%BC%E1%84%80%E1%85%AA%E1%84%80%E1%85%A2%E1%84%8B%E1%85%AD%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png" width="100%" alt="성과 개요 화면"></a></td>
+<td width="50%" valign="top"><strong>성과 개요</strong><br><br><a href="screenshots/01_overview.png"><img src="screenshots/01_overview.png" width="100%" alt="성과 개요 화면"></a><br>전체 이벤트와 주요 지표의 변화를 살펴보고 우선 확인할 기간을 찾습니다.</td>
+<td width="50%" valign="top"><strong>고객 행동 분석</strong><br><br><a href="screenshots/02_customer_analysis.png"><img src="screenshots/02_customer_analysis.png" width="100%" alt="고객 행동 분석 화면"></a><br>이벤트 추이와 기기·요일별 차이를 비교해 고객 행동의 변화 후보를 탐색합니다.</td>
 </tr>
 <tr>
-<td width="35%"><strong>고객 행동 분석</strong><br><br>이벤트 추이와 기기·요일별 차이를 비교해 고객 행동의 변화 후보를 탐색합니다.</td>
-<td width="65%"><a href="screenshots/2.%20%E1%84%80%E1%85%A9%E1%84%80%E1%85%A2%E1%86%A8%E1%84%92%E1%85%A2%E1%86%BC%E1%84%83%E1%85%A9%E1%86%BC%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png"><img src="screenshots/2.%20%E1%84%80%E1%85%A9%E1%84%80%E1%85%A2%E1%86%A8%E1%84%92%E1%85%A2%E1%86%BC%E1%84%83%E1%85%A9%E1%86%BC%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png" width="100%" alt="고객 행동 분석 화면"></a></td>
+<td width="50%" valign="top"><strong>성과 진단</strong><br><br><a href="screenshots/03_performance_diagnosis.png"><img src="screenshots/03_performance_diagnosis.png" width="100%" alt="성과 진단 화면"></a><br>유입·구매, 프로모션, 요일과 기기의 관측 근거를 검토하고 추가 조사가 필요한 문제를 찾습니다.</td>
+<td width="50%" valign="top"><strong>마케팅 전략</strong><br><br><a href="screenshots/04_marketing_strategy.png"><img src="screenshots/04_marketing_strategy.png" width="100%" alt="마케팅 전략 화면"></a><br>분석 사실을 바탕으로 원인 가설, 실행안과 검증할 실험 계획을 세웁니다.</td>
 </tr>
 <tr>
-<td width="35%"><strong>성과 진단</strong><br><br>유입·구매, 프로모션, 요일과 기기의 관측 근거를 검토하고 추가 조사가 필요한 문제를 찾습니다.</td>
-<td width="65%"><a href="screenshots/3.%20%E1%84%89%E1%85%A5%E1%86%BC%E1%84%80%E1%85%AA%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%83%E1%85%A1%E1%86%AB%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png"><img src="screenshots/3.%20%E1%84%89%E1%85%A5%E1%86%BC%E1%84%80%E1%85%AA%E1%84%8C%E1%85%B5%E1%86%AB%E1%84%83%E1%85%A1%E1%86%AB%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png" width="100%" alt="성과 진단 화면"></a></td>
+<td width="50%" valign="top"><strong>분석 보고서</strong><br><br><a href="screenshots/05_report.png"><img src="screenshots/05_report.png" width="100%" alt="분석 보고서 화면"></a><br>선택한 사례와 근거, 전략 제안을 보고서로 정리해 공유합니다.</td>
+<td width="50%" valign="top"><strong>데이터 관리</strong><br><br><a href="screenshots/06_data_management.png"><img src="screenshots/06_data_management.png" width="100%" alt="데이터 관리 화면"></a><br>분석할 파일이나 시연 데이터를 선택하고 데이터의 출처와 분석 가능 범위를 확인합니다.</td>
 </tr>
 <tr>
-<td width="35%"><strong>마케팅 전략</strong><br><br>분석 사실을 바탕으로 원인 가설, 실행안과 검증할 실험 계획을 세웁니다.</td>
-<td width="65%"><a href="screenshots/4.%20%E1%84%86%E1%85%A1%E1%84%8F%E1%85%A6%E1%84%90%E1%85%B5%E1%86%BC%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A3%E1%86%A8%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png"><img src="screenshots/4.%20%E1%84%86%E1%85%A1%E1%84%8F%E1%85%A6%E1%84%90%E1%85%B5%E1%86%BC%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A3%E1%86%A8%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png" width="100%" alt="마케팅 전략 화면"></a></td>
-</tr>
-<tr>
-<td width="35%"><strong>분석 보고서</strong><br><br>선택한 사례와 근거, 전략 제안을 보고서로 정리해 공유합니다.</td>
-<td width="65%"><a href="screenshots/5.%20%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%87%E1%85%A9%E1%84%80%E1%85%A9%E1%84%89%E1%85%A5%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png"><img src="screenshots/5.%20%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%87%E1%85%A9%E1%84%80%E1%85%A9%E1%84%89%E1%85%A5%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png" width="100%" alt="분석 보고서 화면"></a></td>
-</tr>
-<tr>
-<td width="35%"><strong>데이터 관리</strong><br><br>분석할 파일이나 시연 데이터를 선택하고 데이터의 출처와 분석 가능 범위를 확인합니다.</td>
-<td width="65%"><a href="screenshots/6.%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%80%E1%85%AA%E1%86%AB%E1%84%85%E1%85%B5%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png"><img src="screenshots/6.%20%E1%84%83%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%90%E1%85%A5%E1%84%80%E1%85%AA%E1%86%AB%E1%84%85%E1%85%B5%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png" width="100%" alt="데이터 관리 화면"></a></td>
-</tr>
-<tr>
-<td width="35%"><strong>고급 분석 및 실험</strong><br><br>데이터 품질과 오류 주입, 가상 A/B 실험을 별도로 검토합니다.</td>
-<td width="65%"><a href="screenshots/7.%20%E1%84%80%E1%85%A9%E1%84%80%E1%85%B3%E1%86%B8%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%86%E1%85%B5%E1%86%BE%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A3%E1%86%A8%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png"><img src="screenshots/7.%20%E1%84%80%E1%85%A9%E1%84%80%E1%85%B3%E1%86%B8%E1%84%87%E1%85%AE%E1%86%AB%E1%84%89%E1%85%A5%E1%86%A8%E1%84%86%E1%85%B5%E1%86%BE%E1%84%8C%E1%85%A5%E1%86%AB%E1%84%85%E1%85%A3%E1%86%A8%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png" width="100%" alt="고급 분석 및 실험 화면"></a></td>
-</tr>
-<tr>
-<td width="35%"><strong>사용 가이드</strong><br><br>입력 형식과 화면별 사용 순서, 결과를 해석할 때의 주의사항을 확인합니다.</td>
-<td width="65%"><a href="screenshots/8.%20%E1%84%89%E1%85%A1%E1%84%8B%E1%85%AD%E1%86%BC%E1%84%80%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%83%E1%85%B3%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png"><img src="screenshots/8.%20%E1%84%89%E1%85%A1%E1%84%8B%E1%85%AD%E1%86%BC%E1%84%80%E1%85%A1%E1%84%8B%E1%85%B5%E1%84%83%E1%85%B3%20%E1%84%91%E1%85%A6%E1%84%8B%E1%85%B5%E1%84%8C%E1%85%B5.png" width="100%" alt="사용 가이드 화면"></a></td>
+<td width="50%" valign="top"><strong>고급 분석 및 실험</strong><br><br><a href="screenshots/07_advanced_analysis.png"><img src="screenshots/07_advanced_analysis.png" width="100%" alt="고급 분석 및 실험 화면"></a><br>데이터 품질과 오류 주입, 가상 A/B 실험을 별도로 검토합니다.</td>
+<td width="50%" valign="top"><strong>사용 가이드</strong><br><br><a href="screenshots/08_user_guide.png"><img src="screenshots/08_user_guide.png" width="100%" alt="사용 가이드 화면"></a><br>입력 형식과 화면별 사용 순서, 결과를 해석할 때의 주의사항을 확인합니다.</td>
 </tr>
 </table>
 
