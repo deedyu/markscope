@@ -1,0 +1,5 @@
+transaction_id,product_id,unit_price,quantity,item_value
+T001,P001,29000,2,58000
+T002,P002,59000,1,59000
+T003,P003,25000,1,25000
+T003,P004,45000,1,45000

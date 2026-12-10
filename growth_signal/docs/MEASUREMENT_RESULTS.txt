@@ -1,0 +1,37 @@
+macOS-27.2.1-arm64-arm-64bit-Mach-O 3.13.2
+BENCH customers=150 events=1012 orders=41 injected=8 generate=0.0756s inject=0.0167s validate=0.0254s
+BENCH customers=1500 events=10119 orders=476 injected=95 generate=0.7271s inject=0.1496s validate=0.2002s
+BENCH customers=15000 events=103051 orders=4633 injected=927 generate=7.2768s inject=4.4010s validate=1.9404s
+EVAL seed=42 fault=purchase_missing n=8 unit=transaction TP=8.0 FP=0.0 FN=0.0 TN=33.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=purchase_duplicate n=8 unit=transaction TP=8.0 FP=0.0 FN=0.0 TN=33.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=transaction_missing n=8 unit=event TP=8.0 FP=0.0 FN=0.0 TN=33.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=unknown_transaction n=8 unit=event TP=8.0 FP=0.0 FN=0.0 TN=33.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=event_typo n=204 unit=event TP=204.0 FP=0.0 FN=0.0 TN=816.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=required_missing n=204 unit=event TP=204.0 FP=0.0 FN=0.0 TN=816.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=type_error n=204 unit=event TP=204.0 FP=0.0 FN=0.0 TN=816.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=price_error n=8 unit=event TP=8.0 FP=0.0 FN=0.0 TN=33.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=quantity_error n=8 unit=event TP=8.0 FP=0.0 FN=0.0 TN=33.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=value_error n=8 unit=event TP=8.0 FP=0.0 FN=0.0 TN=33.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=currency_error n=8 unit=event TP=8.0 FP=0.0 FN=0.0 TN=33.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=unknown_product n=8 unit=event TP=8.0 FP=0.0 FN=0.0 TN=33.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=identity_missing n=204 unit=event TP=204.0 FP=0.0 FN=0.0 TN=816.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=time_error n=204 unit=event TP=204.0 FP=0.0 FN=0.0 TN=816.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=acquisition_missing n=204 unit=event TP=204.0 FP=0.0 FN=0.0 TN=816.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=42 fault=collection_outage n=204 unit=scope TP=nan FP=nan FN=nan TN=nan precision=nan recall=None f1=None fpr=nan
+EVAL seed=73 fault=purchase_missing n=9 unit=transaction TP=9.0 FP=0.0 FN=0.0 TN=35.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=purchase_duplicate n=9 unit=transaction TP=9.0 FP=0.0 FN=0.0 TN=35.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=transaction_missing n=9 unit=event TP=9.0 FP=0.0 FN=0.0 TN=35.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=unknown_transaction n=9 unit=event TP=9.0 FP=0.0 FN=0.0 TN=35.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=event_typo n=207 unit=event TP=207.0 FP=0.0 FN=0.0 TN=829.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=required_missing n=207 unit=event TP=207.0 FP=0.0 FN=0.0 TN=829.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=type_error n=207 unit=event TP=207.0 FP=0.0 FN=0.0 TN=829.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=price_error n=9 unit=event TP=9.0 FP=0.0 FN=0.0 TN=35.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=quantity_error n=9 unit=event TP=9.0 FP=0.0 FN=0.0 TN=35.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=value_error n=9 unit=event TP=9.0 FP=0.0 FN=0.0 TN=35.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=currency_error n=9 unit=event TP=9.0 FP=0.0 FN=0.0 TN=35.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=unknown_product n=9 unit=event TP=9.0 FP=0.0 FN=0.0 TN=35.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=identity_missing n=207 unit=event TP=207.0 FP=0.0 FN=0.0 TN=829.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=time_error n=207 unit=event TP=207.0 FP=0.0 FN=0.0 TN=829.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=acquisition_missing n=207 unit=event TP=207.0 FP=0.0 FN=0.0 TN=829.0 precision=1.0 recall=1.0 f1=1.0 fpr=0.0
+EVAL seed=73 fault=collection_outage n=207 unit=scope TP=nan FP=nan FN=nan TN=nan precision=nan recall=None f1=None fpr=nan
+AB [{'group': 'A', 'users': 10000, 'true_purchases': 984, 'observed_purchases': 984, 'true_conversion': 0.0984, 'observed_conversion': 0.0984, 'configured_missing_rate': 0.0}, {'group': 'B', 'users': 10000, 'true_purchases': 1191, 'observed_purchases': 602, 'true_conversion': 0.1191, 'observed_conversion': 0.0602, 'configured_missing_rate': 0.5}]

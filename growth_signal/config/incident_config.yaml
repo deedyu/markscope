@@ -1,0 +1,7 @@
+window_days: 7
+min_baseline_days: 3
+min_orders: 3
+drop_ratio: 0.5
+revenue_gap_ratio: 0.2
+duplicate_ratio: 0.1
+missing_parameter_ratio: 0.1

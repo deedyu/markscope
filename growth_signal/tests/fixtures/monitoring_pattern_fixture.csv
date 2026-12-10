@@ -1,0 +1,5 @@
+event_date,device_category,event_name,events,users
+20201101,mobile,unexpected_action,10,8
+20201102,mobile,unexpected_action,10,8
+20201103,mobile,unexpected_action,10,8
+20201104,mobile,unexpected_action,30,20

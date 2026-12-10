@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "description": "MARKSCOPE 내부 분석 스키마. GA4 수집 또는 BigQuery Export 스키마가 아님.",
+  "timezone": "UTC",
+  "timestamp_format": "ISO 8601 UTC, Z 접미사; 초 단위",
+  "event_date_basis": "event_timestamp의 UTC 날짜",
+  "currency": "KRW",
+  "money_type": "integer 원",
+  "common_fields": {
+    "event_id": {
+      "type": "string",
+      "required": true
+    },
+    "event_name": {
+      "type": "string",
+      "required": true
+    },
+    "event_timestamp": {
+      "type": "string (ISO 8601 UTC)",
+      "required": true
+    },
+    "event_date": {
+      "type": "string (YYYY-MM-DD UTC)",
+      "required": true
+    },
+    "user_pseudo_id": {
+      "type": "string|null",
+      "required": false
+    },
+    "session_id": {
+      "type": "string",
+      "required": true
+    },
+    "source": {
+      "type": "string|null",
+      "required": false
+    },
+    "medium": {
+      "type": "string|null",
+      "required": false
+    },
+    "device_category": {
+      "type": "string",
+      "required": true
+    },
+    "transaction_id": {
+      "type": "string|null",
+      "required": false
+    },
+    "currency": {
+      "type": "string|null",
+      "required": false
+    },
+    "value": {
+      "type": "integer|null",
+      "required": false
+    },
+    "items": {
+      "type": "array",
+      "required": true
+    },
+    "event_params": {
+      "type": "object",
+      "required": true
+    }
+  },
+  "item_fields": {
+    "item_id": "string (product_id)",
+    "item_name": "string",
+    "item_category": "string",
+    "price": "integer KRW",
+    "quantity": "integer"
+  },
+  "events": {
+    "session_start": {
+      "required_fields": [],
+      "conditional_fields": {},
+      "items_min": 0
+    },
+    "page_view": {
+      "required_fields": [],
+      "conditional_fields": {},
+      "items_min": 0
+    },
+    "view_item_list": {
+      "required_fields": [
+        "items"
+      ],
+      "conditional_fields": {
+        "currency": "value가 있는 경우 필수"
+      },
+      "items_min": 1
+    },
+    "select_item": {
+      "required_fields": [
+        "items"
+      ],
+      "conditional_fields": {
+        "currency": "value가 있는 경우 필수"
+      },
+      "items_min": 1
+    },
+    "view_item": {
+      "required_fields": [
+        "items"
+      ],
+      "conditional_fields": {
+        "currency": "value가 있는 경우 필수"
+      },
+      "items_min": 1
+    },
+    "add_to_cart": {
+      "required_fields": [
+        "items"
+      ],
+      "conditional_fields": {
+        "currency": "value가 있는 경우 필수"
+      },
+      "items_min": 1
+    },
+    "view_cart": {
+      "required_fields": [
+        "items"
+      ],
+      "conditional_fields": {
+        "currency": "value가 있는 경우 필수"
+      },
+      "items_min": 1
+    },
+    "remove_from_cart": {
+      "required_fields": [
+        "items"
+      ],
+      "conditional_fields": {
+        "currency": "value가 있는 경우 필수"
+      },
+      "items_min": 1
+    },
+    "begin_checkout": {
+      "required_fields": [
+        "items"
+      ],
+      "conditional_fields": {
+        "currency": "value가 있는 경우 필수"
+      },
+      "items_min": 1
+    },
+    "purchase": {
+      "required_fields": [
+        "items",
+        "transaction_id",
+        "currency",
+        "value"
+      ],
+      "conditional_fields": {
+        "currency": "value가 있는 경우 필수"
+      },
+      "items_min": 1
+    }
+  }
+}

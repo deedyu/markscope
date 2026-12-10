@@ -1,0 +1,6 @@
+[
+  {"ecommerce": null},
+  {"event": "view_item", "event_timestamp": "2026-11-01T23:59:59.123Z", "ecommerce": {"currency": "KRW", "value": 89000, "items": [{"item_id": "P001", "item_name": "VEIL Eau de Parfum", "item_category": "Fragrance", "price": 89000, "quantity": 1}]}},
+  {"ecommerce": null},
+  {"event": "purchase", "event_timestamp": "2026-11-02T00:00:00.000Z", "ecommerce": {"transaction_id": "fixture-T1", "currency": "KRW", "value": 89000, "items": [{"item_id": "P001", "item_name": "VEIL Eau de Parfum", "item_category": "Fragrance", "price": 89000, "quantity": 1}]}}
+]

@@ -1,0 +1,4 @@
+version: 1
+p0_min_confirmed_affected: 10
+p1_severities: [CRITICAL, HIGH]
+notes: 'P0은 확정 위반의 영향 단위가 기준 이상일 때만 적용한다. 금액과 원인은 추정하지 않는다.'

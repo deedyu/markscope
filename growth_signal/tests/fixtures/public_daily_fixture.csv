@@ -1,0 +1,3 @@
+event_date,device_category,event_name,events,users
+20201101,mobile,page_view,12,10
+20201102,desktop,purchase,2,2

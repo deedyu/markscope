@@ -1,0 +1,11 @@
+user_id,acquisition_source,acquisition_medium,device_category,first_visit_date
+U001,direct,none,desktop,2026-11-01
+U002,instagram,social,mobile,2026-11-01
+U003,google,organic,desktop,2026-11-01
+U004,direct,none,mobile,2026-11-01
+U005,instagram,social,desktop,2026-11-01
+U006,google,organic,mobile,2026-11-01
+U007,direct,none,desktop,2026-11-01
+U008,instagram,social,mobile,2026-11-01
+U009,google,organic,desktop,2026-11-01
+U010,direct,none,mobile,2026-11-01

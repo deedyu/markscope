@@ -1,0 +1,6 @@
+product_id,product_name,category,price,currency
+P001,ORVEN 티셔츠,의류,29000,KRW
+P002,ORVEN 팬츠,의류,59000,KRW
+P003,ORVEN 모자,액세서리,25000,KRW
+P004,ORVEN 가방,액세서리,45000,KRW
+P005,ORVEN 양말,의류,9000,KRW

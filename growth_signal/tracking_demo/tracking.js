@@ -1,0 +1,15 @@
+/* 가상 데모. GTM 연결 전에는 외부 태그를 로드하지 않는다. */
+window.dataLayer = window.dataLayer || [];
+const products = [{item_id:'P001',item_name:'VEIL Eau de Parfum',item_category:'Fragrance',price:89000},{item_id:'P002',item_name:'Hand Cream',item_category:'Lifestyle',price:24000}];
+let cart = []; let locked = false; let connected = false;
+function emit(event, data = {}) { window.dataLayer.push({ecommerce:null}); const record = {event, event_timestamp:new Date().toISOString(), ecommerce:{currency:'KRW',...data}}; window.dataLayer.push(record); document.querySelector('#log').textContent = JSON.stringify(window.dataLayer,null,2); }
+function value(items) { return items.reduce((sum,item)=>sum+item.price*item.quantity,0); }
+function snapshot() { return cart.map(item=>({...item})); }
+function add(product) { const found=cart.find(item=>item.item_id===product.item_id); if(found) found.quantity++; else cart.push({...product,quantity:1}); emit('add_to_cart',{items:[{...product,quantity:1}],value:product.price}); }
+for(const p of products) { const block=document.createElement('div'); block.textContent=`${p.item_name} ₩${p.price} `; const view=document.createElement('button'); view.textContent='선택 및 상세'; view.onclick=()=>{emit('select_item',{items:[{...p,quantity:1}]});emit('view_item',{items:[{...p,quantity:1}],value:p.price});}; const button=document.createElement('button'); button.textContent='추가'; button.onclick=()=>add(p); const remove=document.createElement('button'); remove.textContent='삭제'; remove.onclick=()=>{const i=cart.findIndex(x=>x.item_id===p.item_id); if(i>=0) {const removed=cart.splice(i,1); emit('remove_from_cart',{items:removed,value:value(removed)});}}; block.append(view,button,remove); document.querySelector('#products').append(block); }
+emit('view_item_list',{items:products.map(p=>({...p,quantity:1}))});
+document.querySelector('#cart').onclick=()=>{if(cart.length) emit('view_cart',{items:snapshot(),value:value(cart)});};
+document.querySelector('#checkout').onclick=()=>{if(cart.length) emit('begin_checkout',{items:snapshot(),value:value(cart)});};
+document.querySelector('#purchase').onclick=()=>{if(locked||!cart.length) return; locked=true; document.querySelector('#purchase').disabled=true; const id=crypto.randomUUID(); emit('purchase',{transaction_id:id,items:snapshot(),value:value(cart)}); cart=[];};
+document.querySelector('#download').onclick=()=>{const file=new Blob([JSON.stringify(window.dataLayer,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download='orven-datalayer.json';a.click();URL.revokeObjectURL(a.href);};
+document.querySelector('#connect').onclick=()=>{const id=document.querySelector('#gtm').value.trim();if(connected || !/^GTM-[A-Z0-9]+$/.test(id)){alert('유효한 GTM ID를 입력하세요.');return;} connected=true;window.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});const script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtm.js?id='+encodeURIComponent(id);document.head.append(script);};

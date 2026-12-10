@@ -1,0 +1,10 @@
+version: 1
+tasks:
+  방문자 및 유입 분석: {fields: [user_pseudo_id, source, medium], rules: [GS_IDENTITY, GS_ACQUISITION, GS_REQUIRED], metrics: [users, sessions]}
+  상품 관심도 분석: {fields: [event_name, items], rules: [GS_REQUIRED, GS_TYPE, GS_PRODUCT_MISMATCH], metrics: [product_interest]}
+  사용자 및 세션 구매 전환율: {fields: [user_pseudo_id, session_id, transaction_id], rules: [GS_IDENTITY, GS_TX_MISSING, GS_TX_DUPLICATE, GS_ORDER_EVENT_MISSING], metrics: [user_cvr, session_cvr], sources: [orders]}
+  채널별 매출 비교: {fields: [source, medium, transaction_id, value, currency], rules: [GS_ACQUISITION, GS_TX_MISSING, GS_TX_DUPLICATE, GS_VALUE, GS_ORDER_EVENT_MISSING], metrics: [purchase_revenue], sources: [orders]}
+  기기별 성과 분석: {fields: [device_category, transaction_id], rules: [GS_REQUIRED, GS_TX_MISSING, GS_TX_DUPLICATE, GS_ORDER_EVENT_MISSING], metrics: [user_cvr, purchase_revenue], sources: [orders]}
+  ROAS 및 CPA 광고 예산 조정: {fields: [transaction_id], rules: [GS_VALUE, GS_TX_DUPLICATE], metrics: [roas, cpa], sources: [advertising, attribution, orders]}
+  신규 고객 획득 비용 분석: {fields: [user_pseudo_id], rules: [GS_IDENTITY], metrics: [cac], sources: [advertising, acquisition_definition]}
+  A/B 테스트 결과 확정: {fields: [user_pseudo_id, transaction_id], rules: [GS_IDENTITY, GS_TX_MISSING, GS_ORDER_EVENT_MISSING], metrics: [user_cvr], sources: [assignments, orders]}

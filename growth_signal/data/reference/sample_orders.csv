@@ -1,0 +1,4 @@
+transaction_id,user_id,session_id,order_timestamp,currency,order_value
+T001,U001,S001,2026-11-01T12:10:00Z,KRW,58000
+T002,U002,S002,2026-11-02T12:10:00Z,KRW,59000
+T003,U003,S003,2026-11-03T12:10:00Z,KRW,70000
